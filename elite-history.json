@@ -949,5 +949,14 @@
     "variant": 1,
     "format": "hook-and-context",
     "template": "elite-twitter-oficial"
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "aggressive",
+    "hook": "Enquanto você confunde especialização com limitação, alguém menos técnico constrói um negócio melhor.",
+    "topic": "nicho",
+    "variant": 2,
+    "format": "bold-only",
+    "template": "elite-twitter-oficial"
   }
 ]
