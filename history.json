@@ -672,5 +672,12 @@
     "layout": "static_neon",
     "hook": "Atendimento rápido sem contexto também perde venda.",
     "photo": "scripts/conecta-art/05-founder-editorial.png"
+  },
+  {
+    "date": "2026-12-01",
+    "format": "carousel",
+    "layout": "editorial_split",
+    "hook": "A meta do mês não pode aparecer apenas no último dia.",
+    "photo": "scripts/conecta-art/04-ai-network.png"
   }
 ]
