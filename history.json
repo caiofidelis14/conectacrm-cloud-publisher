@@ -686,5 +686,12 @@
     "layout": "viral_black",
     "hook": "Negócio parado ocupa espaço e esconde o que realmente importa.",
     "photo": "scripts/conecta-art/01-pipeline-phone.png"
+  },
+  {
+    "date": "2026-12-04",
+    "format": "carousel",
+    "layout": "tweet_card",
+    "hook": "O cliente percebe quando sua empresa não conversa internamente.",
+    "photo": "scripts/conecta-art/02-chat-hub.png"
   }
 ]

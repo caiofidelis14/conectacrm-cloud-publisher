@@ -1,10 +1,15 @@
 {
-  "date": "2026-12-03",
-  "format": "static",
-  "layout": "viral_black",
-  "art": "scripts/conecta-art/01-pipeline-phone.png",
+  "date": "2026-12-04",
+  "format": "carousel",
+  "layout": "tweet_card",
+  "art": "scripts/conecta-art/02-chat-hub.png",
   "files": [
-    "public/2026-12-03/01.jpg"
+    "public/2026-12-04/01.jpg",
+    "public/2026-12-04/02.jpg",
+    "public/2026-12-04/03.jpg",
+    "public/2026-12-04/04.jpg",
+    "public/2026-12-04/05.jpg",
+    "public/2026-12-04/06.jpg"
   ],
-  "caption": "Uma verdade desconfortável sobre vendas:\n\nNegócio parado ocupa espaço e esconde o que realmente importa.\n\nLimpar o pipeline melhora o foco do vendedor e a confiança da previsão.\n\n• Defina prazo máximo\n• Crie alertas\n• Requalifique\n• Encerre quando necessário\n\nOrganize sua operação comercial. Teste o ConectaCRM grátis por 7 dias. Link na bio. 🚀\n\n#ConectaCRM #CRM #Vendas #GestãoComercial #AutomaçãoDeVendas #PME"
+  "caption": "Gestor comercial, preste atenção nisso:\n\nO cliente percebe quando sua empresa não conversa internamente.\n\nUma experiência comercial consistente começa quando todos enxergam o mesmo histórico.\n\n• Centralize contatos\n• Compartilhe notas\n• Registre acordos\n• Evite perguntas repetidas\n\nPare de vender no improviso. Teste o ConectaCRM grátis por 7 dias. Link na bio. 🚀\n\n#ConectaCRM #CRM #Vendas #GestãoComercial #AutomaçãoDeVendas #PME"
 }
