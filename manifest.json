@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "format": "carousel",
-  "layout": "tweet_card",
-  "art": "scripts/conecta-art/02-chat-hub.png",
+  "layout": "static_neon",
+  "art": "scripts/conecta-art/05-founder-editorial.png",
   "files": [
-    "public/2026-12-04/01.jpg",
-    "public/2026-12-04/02.jpg",
-    "public/2026-12-04/03.jpg",
-    "public/2026-12-04/04.jpg",
-    "public/2026-12-04/05.jpg",
-    "public/2026-12-04/06.jpg"
+    "public/2026-12-07/01.jpg",
+    "public/2026-12-07/02.jpg",
+    "public/2026-12-07/03.jpg",
+    "public/2026-12-07/04.jpg",
+    "public/2026-12-07/05.jpg",
+    "public/2026-12-07/06.jpg"
   ],
-  "caption": "Gestor comercial, preste atenção nisso:\n\nO cliente percebe quando sua empresa não conversa internamente.\n\nUma experiência comercial consistente começa quando todos enxergam o mesmo histórico.\n\n• Centralize contatos\n• Compartilhe notas\n• Registre acordos\n• Evite perguntas repetidas\n\nPare de vender no improviso. Teste o ConectaCRM grátis por 7 dias. Link na bio. 🚀\n\n#ConectaCRM #CRM #Vendas #GestãoComercial #AutomaçãoDeVendas #PME"
+  "caption": "Uma verdade desconfortável sobre vendas:\n\nMais ferramentas não resolvem um processo que ninguém segue.\n\nTecnologia potencializa comportamento. Antes de adicionar complexidade, garanta uso consistente.\n\n• Simplifique etapas\n• Treine o time\n• Meça a adesão\n• Ajuste a rotina\n\nPare de vender no improviso. Teste o ConectaCRM grátis por 7 dias. Link na bio. 🚀\n\n#ConectaCRM #CRM #Vendas #GestãoComercial #AutomaçãoDeVendas #PME"
 }
