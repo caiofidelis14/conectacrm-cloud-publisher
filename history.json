@@ -700,5 +700,12 @@
     "layout": "static_neon",
     "hook": "Mais ferramentas não resolvem um processo que ninguém segue.",
     "photo": "scripts/conecta-art/05-founder-editorial.png"
+  },
+  {
+    "date": "2026-12-10",
+    "format": "carousel",
+    "layout": "educational_neon",
+    "hook": "Toda oportunidade sem responsável é uma venda esperando para ser perdida.",
+    "photo": "scripts/conecta-art/03-data-growth.png"
   }
 ]
