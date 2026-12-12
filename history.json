@@ -707,5 +707,12 @@
     "layout": "educational_neon",
     "hook": "Toda oportunidade sem responsável é uma venda esperando para ser perdida.",
     "photo": "scripts/conecta-art/03-data-growth.png"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "carousel",
+    "layout": "static_neon",
+    "hook": "O comercial não deveria depender da memória de ninguém.",
+    "photo": "scripts/conecta-art/05-founder-editorial.png"
   }
 ]
