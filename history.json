@@ -714,5 +714,12 @@
     "layout": "static_neon",
     "hook": "O comercial não deveria depender da memória de ninguém.",
     "photo": "scripts/conecta-art/05-founder-editorial.png"
+  },
+  {
+    "date": "2026-12-15",
+    "format": "carousel",
+    "layout": "educational_neon",
+    "hook": "Quem mede apenas vendas descobre os problemas tarde demais.",
+    "photo": "scripts/conecta-art/03-data-growth.png"
   }
 ]
