@@ -721,5 +721,12 @@
     "layout": "educational_neon",
     "hook": "Quem mede apenas vendas descobre os problemas tarde demais.",
     "photo": "scripts/conecta-art/03-data-growth.png"
+  },
+  {
+    "date": "2026-12-16",
+    "format": "carousel",
+    "layout": "editorial_split",
+    "hook": "Mais leads não resolvem um processo de vendas bagunçado.",
+    "photo": "scripts/conecta-art/04-ai-network.png"
   }
 ]
