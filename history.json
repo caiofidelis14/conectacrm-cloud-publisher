@@ -770,5 +770,12 @@
     "layout": "educational_neon",
     "hook": "Gestão comercial sem dados vira opinião.",
     "photo": "scripts/conecta-art/03-data-growth.png"
+  },
+  {
+    "date": "2027-01-01",
+    "format": "carousel",
+    "layout": "static_neon",
+    "hook": "Automação boa não afasta o cliente. Ela evita o esquecimento.",
+    "photo": "scripts/conecta-art/05-founder-editorial.png"
   }
 ]
